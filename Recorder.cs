@@ -37,7 +37,7 @@ public class Recorder : MonoBehaviour
         }
 
         //En cada frame verificar si el usuario ha decidido parar el micrófono
-        if (Input.GetKeyDown(KeyCode.S))
+        if (Input.GetKeyDown(KeyCode.T))
         {
             Microphone.End(dispositivo);
         }
